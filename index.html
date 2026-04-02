@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>Shinchan - Shiro and the Coal Town</title>
+</head>
+<body>
+
+    <!-- ========== 顶部横幅 Banner ========== -->
+    <img src="assets/shin-chan-banner.jpg" alt="Shinchan Banner" width="100%">
+
+    <!-- ========== 主标题区域 ========== -->
+    <center>
+        <img src="assets/shinchan.gif" alt="Shinchan GIF" width="200">
+        <h1>Shinchan: Shiro and the Coal Town</h1>
+        <p><strong>(Available on: Nintendo Switch and Windows PC)</strong></p>
+    </center>
+
+    <!-- ========== 海报图片 ========== -->
+    <center>
+        <img src="assets/shinchan-coal-town-poster.jpg" alt="Shinchan Coal Town Poster" width="600">
+    </center>
+
+    <!-- ========== 宣传视频 ========== -->
+    <center>
+        <h2>Trailer</h2>
+        <video width="640" height="360" controls>
+            <source src="assets/shinchan-and-the-coal-town.mp4" type="video/mp4">
+            您的浏览器不支持 video 标签。
+        </video>
+    </center>
+
+    <!-- ========== 角色介绍标题 ========== -->
+    <h2>The Characters</h2>
+
+    <!-- ========== 角色表格 ========== -->
+    <table width="100%" border="1">
+        <tr>
+            <td align="center">
+                <img src="assets\character-shinchan.png" alt="Shinchan" width="150">
+                <h3>Shinnosuke Nohara (Shinchan)</h3>
+                <p>The mischievous 5-year-old protagonist known for his hilarious antics and love of choco chips.</p>
+            </td>
+            <td align="center">
+                <img src="assets\character-misae.webp" alt="Misae" width="150">
+                <h3>Misae Nohara (Mom)</h3>
+                <p>Shinchan's short-tempered but loving mother, always trying to keep him in line.</p>
+            </td>
+            <td align="center">
+                <img src="assets\character-hiroshi.webp" alt="Hiroshi" width="150">
+                <h3>Hiroshi Nohara (Dad)</h3>
+                <p>The laid-back father who works at a company and enjoys his evening beer.</p>
+            </td>
+        </tr>
+        <tr>
+            <td align="center">
+                <img src="assets\character-himawari.png" alt="Himawari" width="150">
+                <h3>Himawari (Sister)</h3>
+                <p>The youngest of the Noharas. Loves shiny objects and brand-name goods.</p>
+            </td>
+            <td align="center">
+                <img src="assets\character-shiro.png" alt="Shiro" width="150">
+                <h3>Yukino Nohara (Shiro)</h3>
+                <p>The family dog — small, fluffy, and sometimes the most sensible member of the household.</p>
+            </td>
+            <td align="center">
+                <img src="assets\character-toru-kazama.webp" alt="Kazama" width="150">
+                <h3>Toru Kazama</h3>
+                <p>The smart and responsible friend of Shinchan, often the voice of reason in the group.</p>
+            </td>
+        </tr>
+        <tr>
+            <td align="center">
+                <img src="assets\character-masao-sato.webp" alt="Masao Sato" width="150">
+                <h3>Masao Sato</h3>
+                <p>The timid but kind-hearted friend of Shinchan, often seen carrying his sketchbook.</p>
+            </td>
+            <td align="center">
+                <!-- 预留空位 -->
+            </td>
+            <td align="center">
+                <!-- 预留空位 -->
+            </td>
+        </tr>
+    </table>
+
+    <!-- ========== 谁是你最喜欢的角色 ========== -->
+    <h2>Who's your favorite?</h2>
+
+    <form>
+        <p>Who's your favorite character?</p>
+
+<input type="radio" id="shinchan" name="favorite" value="shinchan">
+<label for="shinchan">Shinnosuke Nohara (Shinchan)</label><br>
+
+<input type="radio" id="misae" name="favorite" value="misae">
+<label for="misae">Misae Nohara (Mom)</label><br>
+
+<input type="radio" id="hiroshi" name="favorite" value="hiroshi">
+<label for="hiroshi">Hiroshi Nohara (Dad)</label><br>
+
+<input type="radio" id="himawari" name="favorite" value="himawari">
+<label for="himawari">Himawari (Sister)</label><br>
+
+<input type="radio" id="shiro" name="favorite" value="shiro">
+<label for="shiro">Yukino Nohara (Shiro)</label><br>
+
+<input type="radio" id="kazama" name="favorite" value="kazama">
+<label for="kazama">Toru Kazama</label><br>
+
+<input type="radio" id="masao" name="favorite" value="masao">
+<label for="masao">Masao Sato</label><br>
+
+        <p>Character not in the list? Write their name below:</p>
+        <label>Your other favourite character:</label>
+        <input type="text" name="other_character"><br><br>
+
+        <label>Why do you like this character?</label><br>
+        <textarea rows="4" cols="50" placeholder="State your reasons in a couple of lines..."></textarea><br><br>
+
+        <h3>Tell us a bit more about yourself</h3>
+
+        <label>Your Name:</label>
+        <input type="text" name="name"><br><br>
+
+        <label>Your Gender:</label>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label><br><br>
+
+        <label>Your Date of Birth:</label>
+        <input type="text" placeholder="dd.mm.yyyy"><br><br>
+
+        <label>Your Email:</label>
+        <input type="email" placeholder="Enter your email"><br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+
+</body>
+</html>
